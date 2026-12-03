@@ -1,6 +1,4 @@
 FreeLanceJobSite 
-ComS 309 Group 35
-
 
 
 
